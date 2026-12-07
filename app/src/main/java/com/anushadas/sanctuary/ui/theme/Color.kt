@@ -1,4 +1,4 @@
-package com.example.sanctuary.ui.theme
+package com.anushadas.sanctuary.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
